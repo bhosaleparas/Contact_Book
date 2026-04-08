@@ -1,0 +1,55 @@
+body {
+  background-color: #f8f9fa;
+}
+
+/* Make table rows look clickable */
+#contactList tr:hover td {
+  background-color: #e9f0ff;
+  cursor: pointer;
+}
+
+/* Avatar initials badge */
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: #0d6efd;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-right: 8px;
+  flex-shrink: 0;
+}
+
+.contact-name-cell {
+  display: flex;
+  align-items: center;
+}
+
+/* View modal detail rows */
+.detail-row {
+  display: flex;
+  align-items: flex-start;
+  padding: 6px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+.detail-row:last-child { border-bottom: none; }
+.detail-label {
+  width: 90px;
+  font-weight: 600;
+  color: #6c757d;
+  flex-shrink: 0;
+  font-size: 0.85rem;
+}
+.detail-value { word-break: break-word; }
+
+/* Empty state */
+.empty-state {
+  text-align: center;
+  padding: 40px 0;
+  color: #6c757d;
+}
+.empty-state i { font-size: 2.5rem; margin-bottom: 10px; display: block; }
